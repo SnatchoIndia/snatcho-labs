@@ -28,10 +28,11 @@
     text-decoration: none;
 }
 
-.logo-icon {
-    width: 24px;
-    height: 24px;
+.logo-image {
+    height: 70px;
+    width: auto;
     flex-shrink: 0;
+    object-fit: contain;
 }
 
 .nav-links {

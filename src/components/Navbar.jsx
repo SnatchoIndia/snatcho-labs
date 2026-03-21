@@ -13,11 +13,7 @@ const Navbar = () => {
         <nav className="navbar">
             <div className="nav-container">
                 <div className="logo">
-                    <svg className="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <circle cx="12" cy="12" r="10" stroke="#00D99F" strokeWidth="2"/>
-                        <path d="M8 12l2 2 4-4" stroke="#00D99F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                    </svg>
-                    <span>Snatcho Labs</span>
+                    <img src="/images/snatcho-labs-logo.jpeg" alt="Snatcho Labs" className="logo-image" />
                 </div>
                 
                 <ul className="nav-links">
