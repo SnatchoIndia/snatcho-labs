@@ -13,11 +13,12 @@ const Hero = () => {
     };
 
     return (
-        <section className="hero">
-            <div className="hero-content">
-                <div className="hero-left">
-                {/* Badge */}
-                <div className="badge">
+        <>
+            <section className="hero">
+                <div className="hero-content">
+                    <div className="hero-left">
+                    {/* Badge */}
+                    <div className="badge">
                     <svg className="badge-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="12" cy="12" r="10" stroke="#00D99F" strokeWidth="2"/>
                         <path d="M8 12l2 2 4-4" stroke="#00D99F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
@@ -147,6 +148,33 @@ const Hero = () => {
                 </div>
             </div>
         </section>
+
+        {/* Stats Section */}
+        <section className="hero-stats">
+            <div className="stats-container">
+                <div className="stat-item">
+                    <p className="stat-value">₹999</p>
+                    <p className="stat-label">Starting price/month</p>
+                    <p className="stat-sublabel">for Founder Program</p>
+                </div>
+                <div className="stat-item">
+                    <p className="stat-value">80%</p>
+                    <p className="stat-label">Cost savings vs hiring</p>
+                    <p className="stat-sublabel">a full-time team</p>
+                </div>
+                <div className="stat-item">
+                    <p className="stat-value">2 wks</p>
+                    <p className="stat-label">Average launch time</p>
+                    <p className="stat-sublabel">for landing pages</p>
+                </div>
+                <div className="stat-item">
+                    <p className="stat-value">0</p>
+                    <p className="stat-label">Lock-in contracts</p>
+                    <p className="stat-sublabel">cancel anytime</p>
+                </div>
+            </div>
+        </section>
+        </>
     );
 };
 
