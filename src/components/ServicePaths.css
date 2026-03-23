@@ -1,0 +1,175 @@
+:root {
+  --green-primary: #10b981;
+  --green-dark: #059669;
+  --blue-primary: #3b82f6;
+  --gray-900: #111827;
+  --gray-500: #6b7280;
+}
+
+.sp-section {
+  padding: 6rem 1.5rem;
+  background-color: #ffffff;
+}
+
+.sp-container {
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+.sp-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.sp-overline {
+  font-size: 0.875rem;
+  color: var(--green-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75rem;
+}
+
+.sp-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--gray-900);
+  margin-bottom: 1rem;
+}
+
+.sp-subtitle {
+  font-size: 1.125rem;
+  color: var(--gray-500);
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+/* Grid & Card Base */
+.sp-grid {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 64rem;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .sp-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+.sp-card {
+  position: relative;
+  padding: 2rem;
+  border-radius: 1rem;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.sp-card-founder {
+  background: linear-gradient(to bottom right, #f0fdf4, #ecfdf5);
+  border-color: #dcfce7;
+}
+
+.sp-card-founder:hover {
+  border-color: #bbf7d0;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.sp-card-enterprise {
+  background-color: var(--gray-900);
+  border-color: #1f2937;
+}
+
+/* Decorative Blobs */
+.sp-blob {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 8rem;
+  height: 8rem;
+  filter: blur(40px);
+  border-radius: 9999px;
+  background: rgba(16, 185, 129, 0.1);
+  pointer-events: none;
+}
+
+.blob-blue { background: rgba(59, 130, 246, 0.2); }
+.blob-purple { bottom: 0; left: 0; top: auto; right: auto; background: rgba(147, 51, 234, 0.1); }
+
+/* Icons & Badges */
+.sp-icon-wrapper {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.sp-card:hover .sp-icon-wrapper { transform: scale(1.1); }
+
+.icon-green { background: linear-gradient(to bottom right, #10b981, #059669); color: white; }
+.icon-blue { background: linear-gradient(to bottom right, #3b82f6, #9333ea); color: white; }
+
+.sp-badge-outline {
+  display: inline-flex;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.badge-green { background: #dcfce7; border: 1px solid #bbf7d0; color: #15803d; }
+.badge-blue { background: rgba(59, 130, 246, 0.2); border: 1px solid rgba(59, 130, 246, 0.3); color: #93c5fd; }
+
+/* Content Styles */
+.sp-card-title { font-size: 1.5rem; margin-bottom: 0.5rem; color: #111827; }
+.sp-card-desc { font-size: 0.875rem; color: var(--gray-500); line-height: 1.6; margin-bottom: 1.5rem; }
+.sp-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: #9ca3af; margin-bottom: 0.75rem; }
+
+.sp-features-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.sp-feature-item { display: flex; align-items: center; gap: 0.5rem; font-size: 0.875rem; color: #4b5563; }
+
+.sp-tag-group { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem; }
+.sp-tag {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  background: white;
+  border: 1px solid #dcfce7;
+  color: #15803d;
+}
+.tag-dark { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.1); color: #d1d5db; }
+
+/* Buttons */
+.sp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.btn-green { background: linear-gradient(to right, #10b981, #059669); color: white; }
+.btn-green:hover { filter: brightness(1.1); }
+
+.btn-white { background: white; color: var(--gray-900); }
+.btn-white:hover { background: #f3f4f6; }
+
+/* Helpers */
+.text-white { color: white; }
+.text-gray { color: #9ca3af; }
+.text-gray-light { color: #d1d5db; }
+.text-green { color: var(--green-primary); }
+.text-blue { color: #60a5fa; }

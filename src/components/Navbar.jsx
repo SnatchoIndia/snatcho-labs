@@ -1,32 +1,100 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
+import { Menu, X } from 'lucide-react';
 import './Navbar.css';
 
-const Navbar = () => {
+const Navbar = ({ onBookConsultation }) => {
+    const [scrolled, setScrolled] = useState(false);
+    const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+    useEffect(() => {
+        const handleScroll = () => {
+            setScrolled(window.scrollY > 20);
+        };
+        window.addEventListener('scroll', handleScroll);
+        return () => window.removeEventListener('scroll', handleScroll);
+    }, []);
+
     const handleNavClick = (sectionId) => {
         const element = document.getElementById(sectionId);
         if (element) {
             element.scrollIntoView({ behavior: 'smooth' });
+            setMobileMenuOpen(false);
         }
     };
 
+    const navItems = [
+        { label: 'Services', id: 'services' },
+        { label: 'Founder Program', id: 'founder' },
+        { label: 'Enterprise', id: 'enterprise' },
+        { label: 'Pricing', id: 'pricing' },
+        { label: 'FAQ', id: 'faq' },
+        { label: 'About', id: 'about' },
+    ];
+
     return (
-        <nav className="navbar">
+        <nav className={`navbar ${scrolled ? 'navbar-scrolled' : ''}`}>
             <div className="nav-container">
-                <div className="logo">
+                {/* Logo */}
+                <button 
+                    onClick={() => handleNavClick('hero')} 
+                    className="logo-button"
+                >
                     <img src="/assets/snatcho-labs-white.png" alt="Snatcho Labs" className="logo-image" />
-                </div>  
+                </button>  
                 
+                {/* Desktop Menu */}
                 <ul className="nav-links">
-                    <li><a href="#services" onClick={() => handleNavClick('services')}>Services</a></li>
-                    <li><a href="#founder" onClick={() => handleNavClick('founder')}>Founder Program</a></li>
-                    <li><a href="#enterprise" onClick={() => handleNavClick('enterprise')}>Enterprise</a></li>
-                    <li><a href="#pricing" onClick={() => handleNavClick('pricing')}>Pricing</a></li>
-                    <li><a href="#faq" onClick={() => handleNavClick('faq')}>FAQ</a></li>
-                    <li><a href="#about" onClick={() => handleNavClick('about')}>About</a></li>
+                    {navItems.map((item) => (
+                        <li key={item.id}>
+                            <a href={`#${item.id}`} onClick={() => handleNavClick(item.id)}>
+                                {item.label}
+                            </a>
+                        </li>
+                    ))}
                 </ul>
                 
-                <button className="cta-button">Book Consultation</button>
+                <button 
+                    onClick={onBookConsultation}
+                    className="cta-button"
+                >
+                    Book Consultation
+                </button>
+
+                {/* Mobile Menu Button */}
+                <button
+                    className="nav-hamburger"
+                    onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+                    aria-label="Toggle mobile menu"
+                >
+                    {mobileMenuOpen ? <X className="menu-icon" /> : <Menu className="menu-icon" />}
+                </button>
             </div>
+
+            {/* Mobile Menu */}
+            {mobileMenuOpen && (
+                <div className="nav-mobile-menu">
+                    <div className="nav-mobile-links">
+                        {navItems.map((item) => (
+                            <button
+                                key={item.id}
+                                onClick={() => handleNavClick(item.id)}
+                                className="nav-mobile-link"
+                            >
+                                {item.label}
+                            </button>
+                        ))}
+                        <button
+                            onClick={() => {
+                                setMobileMenuOpen(false);
+                                onBookConsultation();
+                            }}
+                            className="nav-mobile-cta"
+                        >
+                            Book Consultation
+                        </button>
+                    </div>
+                </div>
+            )}
         </nav>
     );
 };
