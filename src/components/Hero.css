@@ -39,6 +39,7 @@
 
 .hero-right {
     flex: 0 0 400px;
+    margin-top: 80px;
 }
 
 .badge {

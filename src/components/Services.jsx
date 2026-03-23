@@ -86,6 +86,20 @@ const Services = () => {
             ],
             icon: 'hosting',
             color: '#06b6d4'
+        },
+        {
+            id: 7,
+            title: 'CTO as a Service',
+            subtitle: 'We become your startup\'s tech brain.',
+            items: [
+                'Product architecture',
+                'Hiring guidance',
+                'Vendor selection',
+                'Development planning',
+                'Scaling roadmap'
+            ],
+            icon: 'users',
+            color: '#1f2937'
         }
     ];
 
@@ -93,39 +107,50 @@ const Services = () => {
         switch(iconType) {
             case 'rocket':
                 return (
-                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M13.49 5.48c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm-3.6 13.9l1-4.4 2.1 2v6h2v-7.5l-2.1-2 .6-3c1.3 1.5 3.3 2.5 5.5 2.5v-2c-1.9 0-3.5-1-4.3-2.4l-1-1.6c-.4-.6-1-1-1.7-1-.3 0-.5.1-.8.1l-5.2 2.2v4.7h2v-3.4l1.8-.7-1.6 8.1-4.9-1-.4 2 7 1.4z" fill="currentColor"/>
+                    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2C8.13 2 5 5.13 5 9c0 6 7 13 7 13s7-7 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
                     </svg>
                 );
             case 'globe':
                 return (
-                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z" fill="currentColor"/>
+                    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="10"/>
+                        <ellipse cx="12" cy="12" rx="3" ry="10"/>
+                        <path d="M2 12h20" stroke="currentColor" strokeWidth="1" fill="none"/>
                     </svg>
                 );
             case 'code':
                 return (
-                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M9.4 16.6L4.8 12l-1.4 1.4L9.4 19 21 7.4 19.6 6 9.4 16.6z" fill="currentColor"/>
+                    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 7l-6 5 6 5M14 7l6 5-6 5" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                 );
             case 'database':
                 return (
-                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" fill="currentColor"/>
-                        <path d="M12 4c-2.21 0-4 1.79-4 4h8c0-2.21-1.79-4-4-4zm6 7c0-1.1-.9-2-2-2H8c-1.1 0-2 .9-2 2v5h12v-5z" fill="currentColor"/>
+                    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="3" y="3" width="18" height="4" rx="1"/>
+                        <rect x="3" y="10" width="18" height="4" rx="1"/>
+                        <rect x="3" y="17" width="18" height="4" rx="1"/>
                     </svg>
                 );
             case 'automation':
                 return (
-                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="currentColor"/>
+                    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
                     </svg>
                 );
             case 'hosting':
                 return (
-                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M20 13H4c-.55 0-1 .45-1 1v6c0 .55.45 1 1 1h16c.55 0 1-.45 1-1v-6c0-.55-.45-1-1-1zm-1 6h-14v-4h14v4zm1-9H4c-.55 0-1 .45-1 1v2h18v-2c0-.55-.45-1-1-1zm0-4H4c-.55 0-1 .45-1 1v2h18V7c0-.55-.45-1-1-1z" fill="currentColor"/>
+                    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="5" width="20" height="4" rx="1"/>
+                        <rect x="2" y="12" width="20" height="4" rx="1"/>
+                    </svg>
+                );
+            case 'users':
+                return (
+                    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.33 0-4 .67-4 2v2h8v-2c0-1.33-2.67-2-4-2z"/>
+                        <path d="M16 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm2 9v-2c0-1.33-2.67-2-4-2-1.33 0-4 .67-4 2v2h8z"/>
                     </svg>
                 );
             default:
@@ -143,8 +168,8 @@ const Services = () => {
                 <div className="services-grid">
                     {services.map((service) => (
                         <div key={service.id} className="service-card">
-                            <div className="service-icon" style={{ background: service.color + '20' }}>
-                                <div style={{ color: service.color }}>
+                            <div className="service-icon" style={{ background: service.color }}>
+                                <div style={{ color: '#ffffff' }}>
                                     {getIconComponent(service.icon)}
                                 </div>
                             </div>
