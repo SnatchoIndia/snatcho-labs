@@ -1,8 +1,8 @@
 /* Navigation Bar */
 .navbar {
-    background: rgba(2, 9, 9, 0.99);
+    background: #ffffff;
     backdrop-filter: blur(10px);
-    border-bottom: 1px solid rgba(0, 217, 159, 0.1);
+    border-bottom: 1px solid #e5e5e5;
     padding: 1rem 0;
     position: fixed;
     top: 0;
@@ -10,6 +10,7 @@
     right: 0;
     z-index: 100;
     width: 100%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
 .nav-container {
@@ -27,14 +28,16 @@
     gap: 0.75rem;
     font-size: 1.25rem;
     font-weight: 600;
-    color: #ffffff;
+    color: #000000;
     text-decoration: none;
 }
 
 .logo-image {
-    height: 70px;
+    height: 45px;
     width: auto;
+    padding-top: 3px;
     flex-shrink: 0;
+    cursor: pointer;
     object-fit: contain;
 }
 
@@ -47,20 +50,21 @@
 }
 
 .nav-links a {
-    color: #a0a0a0;
+    color: #4a4a4a;
     text-decoration: none;
     font-size: 0.95rem;
+    font-weight: 500;
     transition: color 0.3s ease;
     cursor: pointer;
 }
 
 .nav-links a:hover {
-    color: #00D99F;
+    color: #000000;
 }
 
 .cta-button {
-    background: #ffffff;
-    color: #051515;
+    background: #1a1a1a;
+    color: #ffffff;
     border: none;
     padding: 0.75rem 1.5rem;
     border-radius: 8px;
@@ -71,8 +75,9 @@
 }
 
 .cta-button:hover {
+    background: #000000;
     transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(0, 217, 159, 0.2);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
 /* Responsive Design */

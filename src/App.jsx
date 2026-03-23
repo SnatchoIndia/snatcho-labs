@@ -4,6 +4,8 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Services from './components/Services';
 import About from './components/About';
+import FinalCTA from './components/FinalCTA';
+import Footer from './components/Footer';
 
 function App() {
     return (
@@ -12,6 +14,8 @@ function App() {
             <Hero />
             <Services />
             <About />
+            <FinalCTA />
+            <Footer />
         </div>
     );
 }
