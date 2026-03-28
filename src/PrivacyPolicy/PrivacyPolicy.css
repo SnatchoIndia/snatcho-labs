@@ -1,0 +1,163 @@
+/* Privacy Policy Page */
+.privacy-brand-container {
+  padding: 6rem 1.5rem;
+  background: linear-gradient(to bottom, #f9fafb, #ffffff);
+  min-height: 100vh;
+}
+
+.privacy-legal-page-title {
+  max-width: 80rem;
+  margin: 0 auto 3rem;
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.2;
+}
+
+.privacy-content-card {
+  max-width: 80rem;
+  margin: 0 auto 2rem;
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  border: 1px solid #e5e7eb;
+  padding: 2rem;
+  transition: all 0.3s ease;
+}
+
+.privacy-content-card:hover {
+  border-color: #d1d5db;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.privacy-privpolicy_snatcho,
+.privacy-content-wrapper {
+  color: #374151;
+}
+
+.privacy_paragraph {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+  color: #4b5563;
+}
+
+.privacy-header {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 1.5rem;
+  margin-top: 2rem;
+}
+
+.privacy-header:first-child {
+  margin-top: 0;
+}
+
+.privacy_list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem 0;
+}
+
+.privacy_list li {
+  margin-bottom: 1rem;
+  padding-left: 1.75rem;
+  position: relative;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #4b5563;
+}
+
+.privacy_list li:before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #16a34a;
+  font-weight: bold;
+}
+
+.privacy_list a {
+  color: #16a34a;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.privacy_list a:hover {
+  color: #15803d;
+  text-decoration: underline;
+}
+
+.privacy_paragraph a {
+  color: #16a34a;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.privacy_paragraph a:hover {
+  color: #15803d;
+  text-decoration: underline;
+}
+
+strong {
+  color: #111827;
+  font-weight: 600;
+}
+
+/* Table of Contents */
+.toc {
+  max-width: 80rem;
+  margin: 2rem auto;
+  background-color: #f9fafb;
+  border-radius: 0.75rem;
+  border: 1px solid #e5e7eb;
+  padding: 1.5rem;
+}
+
+.toc h2 {
+  font-size: 1.5rem;
+  color: #111827;
+  margin-bottom: 1rem;
+  margin-top: 0;
+  font-weight: 600;
+}
+
+.toc ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.toc li {
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+  color: #374151;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.toc li:hover {
+  color: #16a34a;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .privacy-brand-container {
+    padding: 4rem 1rem;
+  }
+
+  .privacy-content-card {
+    padding: 1.5rem;
+  }
+
+  .privacy-legal-page-title {
+    margin-bottom: 1.5rem;
+  }
+
+  .privacy_paragraph {
+    font-size: 0.9rem;
+  }
+
+  .privacy-header {
+    font-size: 1.25rem;
+  }
+}

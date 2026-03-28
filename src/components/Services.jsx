@@ -159,7 +159,7 @@ const Services = () => {
     };
 
     return (
-        <section className="what-we-build">
+        <section id="services" className="what-we-build">
             <div className="what-we-build-container">
                 <p className="what-we-build-label">WHAT WE BUILD</p>
                 <h2 className="what-we-build-title">Startup Tech Infrastructure</h2>

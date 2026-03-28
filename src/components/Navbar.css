@@ -58,16 +58,27 @@
     margin-left: 3rem;
 }
 
-.nav-links a {
+.nav-link-button {
+    background: none;
+    border: none;
     color: #4a4a4a;
     text-decoration: none;
     font-size: 0.95rem;
     font-weight: 500;
     transition: color 0.3s ease;
     cursor: pointer;
+    padding: 0;
 }
 
-.nav-links a:hover {
+.nav-link-button:hover {
+    color: #000000;
+}
+
+.navbar-scrolled .nav-link-button {
+    color: #4a4a4a;
+}
+
+.navbar-scrolled .nav-link-button:hover {
     color: #000000;
 }
 
@@ -166,7 +177,7 @@
 }
 
 /* Responsive Design */
-@media (max-width: 768px) {
+@media (max-width: 930px) {
     .nav-container {
         padding: 0 1rem;
     }

@@ -43,7 +43,7 @@ const faqCategories = [
   },
 ];
 
-export default function FAQItem({ q, a }) {
+export function FAQItem({ q, a }) {
   const [open, setOpen] = useState(false);
   return (
     <div className="faq-item">
@@ -63,7 +63,7 @@ export default function FAQItem({ q, a }) {
   );
 }
 
-export function FAQ() {
+export default function FAQ() {
   const [activeCategory, setActiveCategory] = useState('General');
   const active = faqCategories.find((c) => c.category === activeCategory);
 

@@ -1,90 +1,62 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Check, Zap, Star, Rocket, ArrowRight } from 'lucide-react';
 import './FounderPricing.css';
 
 const plans = [
   {
-    name: 'Starter Founder',
-    price: '₹999',
-    offerPrice: '₹599',
-    period: '/month',
+    name: 'Basic Plan',
+    monthlyPrice: '₹999',
+    yearlyPrice: '₹10,000',
     tagline: 'Perfect for idea stage founders.',
     popular: false,
     icon: Zap,
     colorClass: 'icon-gray',
     features: [
-      'Monthly CTO consultation',
-      'Tech roadmap guidance',
-      'Hosting & domain guidance',
-      'Basic website setup support',
-      'Database structure guidance',
-      'Basic analytics setup',
-      'SEO starter support',
-      'Email support',
-    ],
-    bonuses: [
-      'Free startup tech checklist',
-      'Free analytics dashboard template',
-      'Free SEO starter kit',
+      'Pay 1st then avail',
+      'Database Management',
+      'Domain + Website Setup',
+      '3-5 page website',
+      'Basic hosting & form setup',
+      'Personal Tech manager and Consultant',
     ],
   },
   {
-    name: 'Builder',
-    price: '₹2,499',
-    offerPrice: '₹1,999',
-    period: '/month',
+    name: 'Standard Plan',
+    monthlyPrice: '₹2,499',
+    yearlyPrice: '₹25,000',
     tagline: 'For founders actively building.',
     popular: true,
     icon: Star,
     colorClass: 'icon-green',
     features: [
-      'Everything in Starter, plus:',
-      'Payment gateway integration guidance',
-      'Website navigation bot',
-      'Product architecture support',
-      'Vendor selection support',
-      '2 consulting calls monthly',
-      'Priority support',
-      'Tech documentation templates',
-    ],
-    bonuses: [
-      'Free contact form integration',
-      '20% discount on build services',
+      'All benefits of Basic',
+      'Payment gateway integration',
+      'Webpage navigate assistant',
+      '20% discount on extra services',
+      'Preferential Tech Support',
+      'Tech manager & Consultant',
     ],
   },
   {
-    name: 'Launch Partner',
-    price: '₹4,999',
-    offerPrice: '₹4,500',
-    period: '/month',
+    name: 'Premium Plan',
+    monthlyPrice: '₹4,999',
+    yearlyPrice: '₹50,000',
     tagline: 'For serious founders preparing launch.',
     popular: false,
     icon: Rocket,
     colorClass: 'icon-blue-purple',
     features: [
-      'Everything in Builder, plus:',
-      'Weekly CTO consulting',
-      'MVP architecture planning',
-      'Personalized tech strategy',
-      'Website chatbot integration',
-      'Launch readiness planning',
-      'Priority support',
-      'Growth tech planning',
-    ],
-    bonuses: [
-      '35% discount on build services',
-      'Monthly CTO strategy session',
-      'Infrastructure planning guide',
+      'All benefits of Basic & Standard',
+      'Preference in new tech launch',
+      '35% discount on extra services',
+      'Website chatbot',
+      'Personalized Tech Support',
     ],
   },
 ];
 
 export default function FounderPricing({ onBookConsultation }) {
-  const calculateSavings = (price, offer) => {
-    const p = parseInt(price.replace(/[₹,]/g, ''));
-    const o = parseInt(offer.replace(/[₹,]/g, ''));
-    return p - o;
-  };
+  const [isMonthly, setIsMonthly] = useState(true);
 
   return (
     <section id="founder-program" className="fp-section">
@@ -97,13 +69,32 @@ export default function FounderPricing({ onBookConsultation }) {
           </p>
         </div>
 
-        {/* Founding offer banner */}
+        {/* Founding offer banner 
         <div className="fp-banner-wrapper">
           <div className="fp-banner">
             <p className="fp-banner-main">🎯 Founding Startup Offer — Limited to first 10 startups</p>
             <p className="fp-banner-sub">
               Special pricing for early adopters · Cancel anytime · No lock-in
             </p>
+          </div>
+        </div>
+        */}
+
+        {/* Toggle */}
+        <div className="fp-toggle-wrapper">
+          <div className="fp-toggle">
+            <button 
+              className={`fp-toggle-btn ${isMonthly ? 'active' : ''}`}
+              onClick={() => setIsMonthly(true)}
+            >
+              Monthly
+            </button>
+            <button 
+              className={`fp-toggle-btn ${!isMonthly ? 'active' : ''}`}
+              onClick={() => setIsMonthly(false)}
+            >
+              Yearly
+            </button>
           </div>
         </div>
 
@@ -125,13 +116,15 @@ export default function FounderPricing({ onBookConsultation }) {
 
                 <div className="fp-price-section">
                   <div className="fp-price-row">
-                    <span className="fp-old-price">{plan.price}</span>
-                    <span className="fp-new-price">{plan.offerPrice}</span>
-                    <span className="fp-period">{plan.period}</span>
+                    <div className="fp-price-box">
+                      <span className="fp-price">
+                        {isMonthly ? plan.monthlyPrice : plan.yearlyPrice}
+                      </span>
+                      <span className="fp-price-duration">
+                        {isMonthly ? 'Monthly' : 'Yearly'}
+                      </span>
+                    </div>
                   </div>
-                  <p className="fp-savings">
-                    Save ₹{calculateSavings(plan.price, plan.offerPrice)} per month
-                  </p>
                 </div>
 
                 <div className="fp-features-list">
@@ -147,17 +140,6 @@ export default function FounderPricing({ onBookConsultation }) {
                     </div>
                   ))}
                 </div>
-
-                {plan.bonuses.length > 0 && (
-                  <div className="fp-bonus-box">
-                    <p className="fp-bonus-label">Bonuses included</p>
-                    {plan.bonuses.map((bonus, i) => (
-                      <p key={i} className="fp-bonus-item">
-                        <span className="fp-dot">•</span> {bonus}
-                      </p>
-                    ))}
-                  </div>
-                )}
 
                 <button
                   onClick={onBookConsultation}
