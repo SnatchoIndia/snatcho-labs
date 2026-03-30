@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import ErrorBoundary from './components/ErrorBoundary';
 import ScrollToTop from './components/ScrollToTop';
+import ScrollToTopButton from './components/ScrollToTopButton';
 import TypeformModal from './components/TypeformModal';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
@@ -38,8 +39,9 @@ function App() {
             <TypeformModal 
                 isOpen={isTypeformOpen} 
                 onClose={handleCloseTypeform} 
-                formId={import.meta.env.VITE_TYPEFORM_ID}
+                formId={import.meta.env.VITE_FORM_URL}
             />
+            <ScrollToTopButton />
             <ErrorBoundary>
                 <Routes>
                     <Route path="/" element={

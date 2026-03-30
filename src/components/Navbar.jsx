@@ -1,12 +1,14 @@
 import React, { useState, useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import './Navbar.css';
 
 const Navbar = ({ onBookConsultation }) => {
     const navigate = useNavigate();
+    const location = useLocation();
     const [scrolled, setScrolled] = useState(false);
     const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+    const isLegalPage = location.pathname === '/privacy' || location.pathname === '/terms';
 
     useEffect(() => {
         let ticking = false;
@@ -24,10 +26,16 @@ const Navbar = ({ onBookConsultation }) => {
     }, []);
 
     const handleNavClick = (sectionId) => {
-        const element = document.getElementById(sectionId);
-        if (element) {
-            element.scrollIntoView({ behavior: 'smooth' });
+        // If on a legal page, navigate to home first with scroll section state
+        if (isLegalPage) {
+            navigate('/', { state: { scrollToSection: sectionId } });
             setMobileMenuOpen(false);
+        } else {
+            const element = document.getElementById(sectionId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+                setMobileMenuOpen(false);
+            }
         }
     };
 
