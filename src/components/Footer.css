@@ -192,30 +192,133 @@
 
 /* Responsive Design */
 @media (max-width: 768px) {
+    .footer {
+        padding-top: 2.5rem;
+    }
+
     .footer-container {
         grid-template-columns: 1fr;
         gap: 2rem;
         padding: 0 1rem;
+        margin-bottom: 2rem;
+    }
+
+    .footer-left {
+        gap: 1rem;
+    }
+
+    .footer-logo {
+        height: 40px;
+    }
+
+    .footer-description {
+        font-size: 0.85rem;
+        line-height: 1.5;
     }
 
     .footer-links {
-        grid-template-columns: 1fr;
-        gap: 2rem;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+    }
+
+    .footer-column h3 {
+        font-size: 0.95rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .footer-column ul {
+        gap: 0.5rem;
+    }
+
+    .footer-link-btn {
+        font-size: 0.85rem;
+    }
+
+    .footer-bottom {
+        padding: 1.5rem;
     }
 
     .footer-bottom-content {
         flex-direction: column;
         padding: 0 1rem;
+        gap: 1.5rem;
     }
 
     .footer-copyright {
         width: 100%;
         text-align: center;
         justify-content: center;
+        flex-direction: column;
+        gap: 0.5rem;
+        min-width: unset;
+    }
+
+    .footer-copyright p {
+        margin: 0;
+        font-size: 0.8rem;
+    }
+
+    .separator {
+        display: none;
     }
 
     .footer-legal {
         width: 100%;
         justify-content: center;
+        gap: 1rem;
+    }
+
+    .footer-legal a {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-container {
+        gap: 1.5rem;
+        padding: 0 0.75rem;
+    }
+
+    .footer-logo {
+        height: 35px;
+    }
+
+    .footer-description {
+        font-size: 0.8rem;
+    }
+
+    .footer-links {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .footer-column h3 {
+        font-size: 0.9rem;
+    }
+
+    .footer-column ul {
+        gap: 0.4rem;
+    }
+
+    .footer-link-btn {
+        font-size: 0.8rem;
+    }
+
+    .contact-item {
+        gap: 0.5rem;
+        font-size: 0.85rem;
+    }
+
+    .contact-icon {
+        width: 18px;
+        height: 18px;
+    }
+
+    .footer-bottom {
+        padding: 1rem;
+    }
+
+    .footer-bottom-content {
+        padding: 0 0.5rem;
     }
 }

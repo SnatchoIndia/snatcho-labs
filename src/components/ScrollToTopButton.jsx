@@ -4,6 +4,7 @@ import './ScrollToTopButton.css';
 function ScrollToTopButton() {
   const [isVisible, setIsVisible] = useState(false);
   const [scrollProgress, setScrollProgress] = useState(0);
+  const [buttonBottom, setButtonBottom] = useState('2rem');
 
   const handleScroll = () => {
     const windowHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
@@ -12,6 +13,23 @@ function ScrollToTopButton() {
     
     setScrollProgress(progress);
     setIsVisible(scrollTop > 300);
+
+    // Adjust button position to avoid footer overlap
+    const footer = document.querySelector('footer');
+    if (footer) {
+      const footerRect = footer.getBoundingClientRect();
+      const buttonHeight = 60; // button size + padding
+      const viewportHeight = window.innerHeight;
+      
+      // If footer is visible in viewport, move button above it
+      if (footerRect.top < viewportHeight) {
+        const spaceFromBottom = viewportHeight - footerRect.top + 1;
+        setButtonBottom(`${spaceFromBottom}px`);
+      } else {
+        // Back to default when footer is not visible
+        setButtonBottom('2rem');
+      }
+    }
   };
 
   const scrollToTop = () => {
@@ -31,6 +49,7 @@ function ScrollToTopButton() {
       className={`scroll-to-top ${isVisible ? 'visible' : ''}`}
       onClick={scrollToTop}
       aria-label="Scroll to top"
+      style={{ bottom: buttonBottom }}
     >
       <svg width="100" height="100" viewBox="0 0 100 100">
         {/* Background circle */}

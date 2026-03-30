@@ -1,6 +1,5 @@
 .scroll-to-top {
   position: fixed;
-  bottom: 2rem;
   right: 2rem;
   width: 60px;
   height: 60px;
@@ -12,7 +11,7 @@
   align-items: center;
   justify-content: center;
   opacity: 0;
-  transition: opacity 0.3s ease, transform 0.3s ease;
+  transition: opacity 0.3s ease, transform 0.3s ease, bottom 0.2s ease;
   pointer-events: none;
   z-index: 1000;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
@@ -45,7 +44,6 @@
 
 @media (max-width: 768px) {
   .scroll-to-top {
-    bottom: 1rem;
     right: 1rem;
     width: 50px;
     height: 50px;
