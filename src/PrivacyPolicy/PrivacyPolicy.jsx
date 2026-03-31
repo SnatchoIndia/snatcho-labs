@@ -158,8 +158,8 @@ function PrivacyPolicy() {
     <p className="privacy-paragraph">
       <strong>How do you exercise your rights?</strong> The easiest way to
       exercise your rights is by contacting us at{" "}
-      <a href="mailto:hello@snatchoindia.com">
-        hello@snatchoindia.com
+      <a href="mailto:snatcholabs@snatchoindia.com">
+        snatcholabs@snatchoindia.com
       </a>
       . We will consider and act upon any request in accordance with applicable
       data protection laws.
@@ -1000,7 +1000,7 @@ function PrivacyPolicy() {
 
     <p className="privacy_paragraph">
       If you have questions or comments about your privacy rights, you may email
-      us at <strong>hello@snatchoindia.com</strong>.
+      us at <strong>snatcholabs@snatchoindia.com</strong>.
     </p>
 
   </div>
@@ -1100,7 +1100,7 @@ function PrivacyPolicy() {
     </p>
 
     <p className="privacy_paragraph">
-      Email: <strong>hello@snatchoindia.com</strong>
+      Email: <strong>snatcholabs@snatchoindia.com</strong>
     </p>
 
   </div>
@@ -1134,7 +1134,7 @@ function PrivacyPolicy() {
 
     <p className="privacy_paragraph">
       To request a review, update, or deletion of your personal information,
-      please contact us at <strong>hello@snatchoindia.com</strong>.
+      please contact us at <strong>snatcholabs@snatchoindia.com</strong>.
     </p>
 
   </div>

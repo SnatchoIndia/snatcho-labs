@@ -24,7 +24,7 @@ export default function FinalCTA({ onBookConsultation }) {
             <ArrowRight className="arrow-icon" />
           </button>
           <a
-            href="mailto:hello@snatcholabs.com"
+            href="mailto:snatcholabs@snatchoindia.com"
             className="cta-button-secondary"
           >
             Contact Snatcho Labs

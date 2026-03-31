@@ -176,7 +176,7 @@ function TermsAndConditions() {
         If you wish to make any use of the Services, Content, or Marks other than
         as set out in this section or elsewhere in our Legal Terms, please
         address your request to:{" "}
-        <strong>hello@snatchoindia.com</strong>.
+        <strong>snatcholabs@snatchoindia.com</strong>.
       </p>
 
       <p className="terms-p">
@@ -413,7 +413,7 @@ function TermsAndConditions() {
 
   <p className="terms-p">
     If you have any questions or are unsatisfied with our Services, please
-    email us at <strong>hello@snatchoindia.com</strong>.
+    email us at <strong>snatcholabs@snatchoindia.com</strong>.
   </p>
 
   <h3 className="terms-h3">Fee Changes</h3>
@@ -1470,12 +1470,12 @@ function TermsAndConditions() {
     Flat No. 304, G/3 Building, Suryakiran Chs Ltd<br />
     Mira Road, Thane – 401107<br />
     Maharashtra, India<br />
-    {/* <strong>hello@snatchoindia.com</strong> */}
+    {/* <strong>snatcholabs@snatchoindia.com</strong> */}
   </p>
   
   {/* {" "} */}
   <a
-    href="mailto:hello@snatchoindia.com"
+    href="mailto:snatcholabs@snatchoindia.com"
     className="email-link"
   >
     snatcholabs@snatchoindia.com
