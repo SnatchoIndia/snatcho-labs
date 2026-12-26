@@ -1,0 +1,153 @@
+.ap-hero {
+  max-width: 780px;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.ap-hero__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.ap-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.ap-status-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0.875rem 1rem;
+  border-radius: var(--radius-md, 0.5rem);
+  background: var(--surface-paper, #fff);
+  border: 1px solid var(--border-subtle, #e2e8e5);
+  color: var(--text-secondary, #475569);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.ap-status-note svg {
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+  color: var(--accent-emerald-deep, #047857);
+}
+
+.ap-section-head {
+  max-width: 680px;
+  display: grid;
+  gap: 0.65rem;
+  margin-bottom: 2rem;
+}
+
+.ap-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.25rem;
+}
+
+.ap-step-card {
+  display: grid;
+  gap: 0.65rem;
+  height: 100%;
+}
+
+.ap-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.25rem;
+}
+
+.ap-feature-card {
+  display: grid;
+  gap: 0.7rem;
+  height: 100%;
+}
+
+.ap-feature-card__icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.625rem;
+  display: grid;
+  place-items: center;
+  background: rgba(0, 217, 159, 0.12);
+  color: var(--accent-emerald-deep, #047857);
+}
+
+.ap-split {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.ap-checklist,
+.ap-security {
+  display: grid;
+  gap: 1rem;
+}
+
+.ap-checklist__head {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--accent-emerald-deep, #047857);
+}
+
+.ap-checklist ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.ap-checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  line-height: 1.5;
+  color: var(--text-primary, #0f172a);
+}
+
+.ap-checklist li svg {
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+  color: var(--accent-emerald-deep, #047857);
+}
+
+.ap-security__list {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.ap-security__item strong {
+  display: block;
+  margin-bottom: 0.2rem;
+  font-size: 0.95rem;
+}
+
+.ap-security__item p {
+  margin: 0;
+  color: var(--text-secondary, #475569);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.ap-cta {
+  max-width: 720px;
+  display: grid;
+  gap: 1rem;
+}
+
+.ap-cta__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.875rem;
+  margin-top: 0.5rem;
+}

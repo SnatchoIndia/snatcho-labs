@@ -7,27 +7,40 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# Node & frontend builds
+node_modules/
+dist/
+dist-ssr/
+.vite/
 *.local
 
-# Editor directories and files
+# Python & MIS Tool backend runtime
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+var/
+mis-tool/backend/var/
+*.xlsx
+*.xlsm
+*.pdf
+!website/public/**
+
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+!website/.env.example
+wrangler.toml
+
+# Editor / OS
 .vscode/*
 !.vscode/extensions.json
-.idea
+.idea/
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
+Thumbs.db
 *.sw?
 
-# Environment
-.env
-.env.local
-.env.*.local
-
-# Build
-dist/
-build/
+# Local isolated product workspace & agent scratch
+_product-workspace/

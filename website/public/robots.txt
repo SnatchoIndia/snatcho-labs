@@ -1,0 +1,21 @@
+# Snatcho Labs Robots Policy
+# Search crawlers and OAI-SearchBot are explicitly allowed for organic & search-engine discovery.
+# GPTBot training crawler remains disallowed per existing production policy.
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://labs.snatchoindia.com/sitemap.xml

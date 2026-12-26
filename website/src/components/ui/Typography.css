@@ -1,0 +1,103 @@
+.sl-heading {
+  font-family: var(--font-sans);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.sl-heading--balance {
+  text-wrap: balance;
+}
+
+.sl-heading--display {
+  font-size: var(--text-display);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tighter);
+}
+
+.sl-heading--h1 {
+  font-size: clamp(2rem, 3.6vw, var(--text-5xl));
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tighter);
+}
+
+.sl-heading--h2 {
+  font-size: clamp(1.625rem, 2.8vw, var(--text-4xl));
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-tight);
+}
+
+.sl-heading--h3 {
+  font-size: clamp(1.25rem, 1.8vw, var(--text-2xl));
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-tight);
+}
+
+.sl-heading--h4 {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+}
+
+.sl-text {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+.sl-text--lead {
+  font-size: var(--text-lg);
+  line-height: var(--leading-relaxed);
+  color: var(--text-secondary);
+}
+
+.sl-text--body {
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--text-secondary);
+}
+
+.sl-text--small {
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--text-secondary);
+}
+
+.sl-text--muted {
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--text-muted);
+}
+
+.sl-text--measure-prose {
+  max-width: var(--measure-prose);
+}
+
+.sl-text--measure-wide {
+  max-width: 80ch;
+}
+
+.sl-spec-label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-none);
+  letter-spacing: var(--tracking-mono);
+}
+
+.sl-spec-label--muted {
+  color: var(--text-muted);
+}
+
+.sl-spec-label--accent {
+  color: var(--text-accent);
+}
+
+.sl-spec-label--primary {
+  color: var(--text-primary);
+}

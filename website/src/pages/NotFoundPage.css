@@ -1,0 +1,13 @@
+.notfound-box {
+  max-width: 44rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.notfound-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}

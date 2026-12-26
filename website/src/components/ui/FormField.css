@@ -1,0 +1,119 @@
+.sl-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.sl-field__label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.sl-field__required {
+  color: var(--status-error-fg);
+}
+
+.sl-input {
+  width: 100%;
+  min-height: var(--input-height);
+  padding: var(--input-py) var(--input-px);
+  border-radius: var(--input-radius);
+  border: 1px solid var(--input-border);
+  background-color: var(--input-bg);
+  color: var(--input-fg);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  transition:
+    border-color var(--duration-fast) var(--ease-standard),
+    box-shadow var(--duration-fast) var(--ease-standard),
+    background-color var(--duration-fast) var(--ease-standard);
+}
+
+.sl-input::placeholder {
+  color: var(--input-placeholder);
+  opacity: 0.9;
+}
+
+.sl-input:hover:not(:disabled) {
+  border-color: var(--input-border-hover);
+}
+
+.sl-input:focus-visible {
+  outline: none;
+  border-color: var(--input-border-focus);
+  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.18);
+}
+
+.sl-input--error {
+  border-color: var(--input-border-error);
+}
+
+.sl-input--error:focus-visible {
+  border-color: var(--input-border-error);
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.16);
+}
+
+.sl-input:disabled {
+  background-color: var(--bg-surface-subtle);
+  color: var(--text-muted);
+  cursor: not-allowed;
+}
+
+.sl-textarea {
+  min-height: 7.5rem;
+  resize: vertical;
+}
+
+.sl-select {
+  cursor: pointer;
+  padding-right: 2.25rem;
+  text-overflow: ellipsis;
+}
+
+.sl-field__hint {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.sl-field__error {
+  font-size: var(--text-xs);
+  font-weight: var(--weight-medium);
+  color: var(--status-error-fg);
+  margin: 0;
+}
+
+.sl-checkbox-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.sl-checkbox-label {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  min-height: var(--input-height);
+  padding: var(--space-2) 0;
+  cursor: pointer;
+}
+
+.sl-checkbox-input {
+  width: 1.125rem;
+  height: 1.125rem;
+  margin-top: 0.15rem;
+  accent-color: var(--accent-primary);
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.sl-checkbox-text {
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--text-secondary);
+}

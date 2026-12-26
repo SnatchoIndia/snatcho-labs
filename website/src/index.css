@@ -1,0 +1,5 @@
+/* Global Styles Entry — Imports self-hosted typography, 3-layer tokens, and base foundations */
+@import '@fontsource-variable/manrope';
+@import '@fontsource-variable/jetbrains-mono';
+@import './styles/tokens.css';
+@import './styles/base.css';

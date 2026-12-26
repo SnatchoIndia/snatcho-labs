@@ -1,0 +1,326 @@
+/* ==========================================================================
+   SNATCHO LABS — THREE-LAYER DESIGN TOKEN ARCHITECTURE
+   Layer 1: Primitive Tokens (raw values)
+   Layer 2: Semantic Tokens (surface & intent mappings, WCAG AA+ verified)
+   Layer 3: Component Tokens (reusable UI primitive contracts)
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+     LAYER 1: PRIMITIVE TOKENS
+     ------------------------------------------------------------------------ */
+
+  /* Brand & Dark Engineering Neutrals */
+  --primitive-obsidian: #020909;
+  --primitive-deep-teal: #071717;
+  --primitive-elevated-dark: #0e2424;
+  --primitive-dark-border: #1b3a3a;
+  --primitive-dark-border-strong: #275252;
+
+  /* Brand Emerald & Teal Accents */
+  --primitive-emerald-signal: #00d99f;
+  --primitive-emerald-signal-hover: #00c28e;
+  --primitive-emerald-50: #ecfdf5;
+  --primitive-emerald-100: #d1fae5;
+  --primitive-emerald-500: #10b981;
+  --primitive-emerald-600: #059669;
+  --primitive-emerald-700: #047857;
+  --primitive-emerald-800: #065f46;
+  --primitive-teal-700: #0f766e;
+
+  /* Light Architectural Surfaces */
+  --primitive-white: #ffffff;
+  --primitive-mint-stone: #f6f8f7;
+  --primitive-stone-100: #eef2f0;
+  --primitive-border-light: #e2e8e5;
+  --primitive-border-strong: #c5d0cc;
+
+  /* Neutral Ink Scales */
+  --primitive-ink-950: #0b1312;
+  --primitive-ink-800: #1f2e2b;
+  --primitive-ink-700: #33413e;
+  --primitive-ink-600: #4b5e59;
+
+  --primitive-ink-dark-primary: #f2f7f5;
+  --primitive-ink-dark-secondary: #c2d1cc;
+  --primitive-ink-dark-muted: #8fa69f;
+
+  /* Semantic Status Primitives */
+  --primitive-red-50: #fef2f2;
+  --primitive-red-200: #fecaca;
+  --primitive-red-400: #f87171;
+  --primitive-red-600: #dc2626;
+  --primitive-red-700: #b91c1c;
+
+  --primitive-amber-50: #fffbeb;
+  --primitive-amber-200: #fde68a;
+  --primitive-amber-400: #fbbf24;
+  --primitive-amber-700: #b45309;
+
+  --primitive-sky-50: #f0f9ff;
+  --primitive-sky-200: #bae6fd;
+  --primitive-sky-400: #38bdf8;
+  --primitive-sky-700: #0369a1;
+
+  /* Typography Families */
+  --primitive-font-sans: 'Manrope Variable', 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --primitive-font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Type Scale (1rem = 16px base) */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg: 1.125rem;     /* 18px */
+  --text-xl: 1.25rem;      /* 20px */
+  --text-2xl: 1.5rem;      /* 24px */
+  --text-3xl: 1.875rem;    /* 30px */
+  --text-4xl: 2.375rem;    /* 38px */
+  --text-5xl: 3.125rem;    /* 50px */
+  --text-display: clamp(2.25rem, 4.4vw, 3.625rem); /* 36px -> 58px */
+
+  /* Line Heights */
+  --leading-none: 1;
+  --leading-tight: 1.14;
+  --leading-snug: 1.28;
+  --leading-normal: 1.55;
+  --leading-relaxed: 1.68;
+
+  /* Letter Spacing (capped at -0.03em floor for legibility) */
+  --tracking-tighter: -0.028em;
+  --tracking-tight: -0.018em;
+  --tracking-normal: 0em;
+  --tracking-wide: 0.04em;
+  --tracking-mono: 0.06em;
+
+  /* Font Weights */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Spacing Scale (4px / 0.25rem base) */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+  --space-24: 6rem;     /* 96px */
+  --space-28: 7rem;     /* 112px */
+
+  /* Radii */
+  --radius-xs: 0.25rem;  /* 4px */
+  --radius-sm: 0.375rem; /* 6px */
+  --radius-md: 0.5rem;   /* 8px */
+  --radius-lg: 0.75rem;  /* 12px */
+  --radius-xl: 1rem;     /* 16px */
+  --radius-pill: 9999px;
+
+  /* Elevation (soft directional offset only; avoid zero-offset halos) */
+  --shadow-xs: 0 1px 2px rgba(2, 9, 9, 0.05);
+  --shadow-sm: 0 2px 6px rgba(2, 9, 9, 0.06), 0 1px 2px rgba(2, 9, 9, 0.04);
+  --shadow-md: 0 10px 24px -6px rgba(2, 9, 9, 0.1), 0 4px 8px -4px rgba(2, 9, 9, 0.05);
+  --shadow-lg: 0 20px 40px -12px rgba(2, 9, 9, 0.16), 0 8px 16px -8px rgba(2, 9, 9, 0.06);
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast: 150ms;
+  --duration-base: 240ms;
+  --duration-slow: 420ms;
+
+  /* Z-Index Layers */
+  --z-base: 1;
+  --z-sticky: 100;
+  --z-overlay: 1000;
+  --z-modal: 1100;
+  --z-skip: 2000;
+
+  /* ------------------------------------------------------------------------
+     LAYER 2: SEMANTIC TOKENS (Light Architectural Paper Defaults)
+     ------------------------------------------------------------------------ */
+
+  --font-sans: var(--primitive-font-sans);
+  --font-mono: var(--primitive-font-mono);
+
+  /* Backgrounds & Surfaces */
+  --bg-canvas: var(--primitive-white);
+  --bg-surface: var(--primitive-white);
+  --bg-surface-muted: var(--primitive-mint-stone);
+  --bg-surface-subtle: var(--primitive-stone-100);
+  --bg-obsidian: var(--primitive-obsidian);
+  --bg-deep-teal: var(--primitive-deep-teal);
+  --bg-elevated-dark: var(--primitive-elevated-dark);
+
+  /* Text Hierarchy (all >= 4.5:1 on light surfaces) */
+  --text-primary: var(--primitive-ink-950);      /* ~18.1:1 on #FFFFFF */
+  --text-secondary: var(--primitive-ink-700);    /* ~9.8:1 on #FFFFFF */
+  --text-muted: var(--primitive-ink-600);        /* ~6.5:1 on #FFFFFF */
+  --text-accent: var(--primitive-emerald-700);   /* ~5.48:1 on #FFFFFF */
+  --text-accent-hover: var(--primitive-emerald-800);
+  --text-inverse: var(--primitive-white);
+
+  /* Borders */
+  --border-default: var(--primitive-border-light);
+  --border-strong: var(--primitive-border-strong);
+  --border-accent: var(--primitive-emerald-600);
+
+  /* Interactive Accents */
+  --accent-primary: var(--primitive-emerald-700);       /* #047857: white text 5.48:1 */
+  --accent-primary-hover: var(--primitive-emerald-800); /* #065F46: white text 7.7:1 */
+  --accent-primary-fg: var(--primitive-white);
+  --accent-icon: var(--primitive-emerald-600);          /* >= 3:1 non-text UI */
+  --accent-signal: var(--primitive-emerald-signal);     /* #00D99F for dark surfaces */
+  --accent-secondary: var(--primitive-teal-700);
+  --accent-tint: var(--primitive-emerald-50);
+  --accent-tint-border: var(--primitive-emerald-100);
+
+  /* Primary Dark CTA (high-contrast editorial ink button on light) */
+  --action-dark-bg: var(--primitive-ink-950);
+  --action-dark-hover: var(--primitive-elevated-dark);
+  --action-dark-fg: var(--primitive-white);
+
+  /* Focus Ring */
+  --focus-ring: var(--primitive-emerald-600);
+  --focus-ring-offset: 2px;
+
+  /* Semantic Status (light surface contrast verified) */
+  --status-success-bg: var(--primitive-emerald-50);
+  --status-success-border: var(--primitive-emerald-100);
+  --status-success-fg: var(--primitive-emerald-800);
+
+  --status-warning-bg: var(--primitive-amber-50);
+  --status-warning-border: var(--primitive-amber-200);
+  --status-warning-fg: var(--primitive-amber-700);
+
+  --status-error-bg: var(--primitive-red-50);
+  --status-error-border: var(--primitive-red-200);
+  --status-error-fg: var(--primitive-red-700);
+
+  --status-info-bg: var(--primitive-sky-50);
+  --status-info-border: var(--primitive-sky-200);
+  --status-info-fg: var(--primitive-sky-700);
+
+  /* Layout Rhythm */
+  --container-max: 78rem;     /* 1248px */
+  --container-narrow: 56rem;  /* 896px */
+  --container-wide: 88rem;    /* 1408px */
+  --container-gutter: var(--space-6);
+  --section-py-compact: var(--space-12);
+  --section-py: var(--space-20);
+  --section-py-spacious: var(--space-28);
+  --measure-prose: 68ch;
+
+  /* ------------------------------------------------------------------------
+     LAYER 3: COMPONENT TOKENS
+     ------------------------------------------------------------------------ */
+
+  /* Button */
+  --btn-radius: var(--radius-md);
+  --btn-font-weight: var(--weight-semibold);
+  --btn-height-sm: 2.375rem;  /* 38px */
+  --btn-height-md: 2.75rem;   /* 44px WCAG touch target */
+  --btn-height-lg: 3.125rem;  /* 50px */
+  --btn-px-sm: var(--space-4);
+  --btn-px-md: var(--space-5);
+  --btn-px-lg: var(--space-6);
+
+  /* Surface / Card */
+  --surface-bg: var(--bg-surface);
+  --surface-fg: var(--text-primary);
+  --surface-border: var(--border-default);
+  --surface-radius: var(--radius-lg);
+  --surface-padding-sm: var(--space-4);
+  --surface-padding-md: var(--space-6);
+  --surface-padding-lg: var(--space-8);
+
+  /* Form Inputs */
+  --input-height: 2.75rem;    /* 44px touch target */
+  --input-bg: var(--primitive-white);
+  --input-fg: var(--text-primary);
+  --input-placeholder: var(--primitive-ink-600);
+  --input-border: var(--primitive-border-strong);
+  --input-border-hover: var(--primitive-ink-600);
+  --input-border-focus: var(--primitive-emerald-600);
+  --input-border-error: var(--primitive-red-600);
+  --input-radius: var(--radius-md);
+  --input-px: var(--space-4);
+  --input-py: var(--space-3);
+
+  /* Badge */
+  --badge-radius: var(--radius-pill);
+  --badge-px: var(--space-3);
+  --badge-py: 0.25rem;
+
+  /* Legacy Compatibility Aliases (preserved for unmigrated existing components) */
+  --primary-green: var(--primitive-emerald-signal);
+  --dark-bg: #0a3a3a;
+  --dark-secondary: #0d4a4a;
+  --text-light: #e0e0e0;
+  --text-muted: #a0a0a0;
+  --white: #ffffff;
+}
+
+/* --------------------------------------------------------------------------
+   DARK ENGINEERING SURFACE CONTEXT (Obsidian & Deep Teal)
+   -------------------------------------------------------------------------- */
+[data-surface='dark'],
+.surface-dark-context {
+  --bg-canvas: var(--primitive-obsidian);
+  --bg-surface: var(--primitive-deep-teal);
+  --bg-surface-muted: var(--primitive-elevated-dark);
+  --bg-surface-subtle: #133030;
+
+  --text-primary: var(--primitive-ink-dark-primary);     /* ~15:1+ */
+  --text-secondary: var(--primitive-ink-dark-secondary); /* ~9.5:1+ */
+  --text-muted: var(--primitive-ink-dark-muted);         /* ~5.5:1+ */
+  --text-accent: var(--primitive-emerald-signal);        /* 8.3:1-10.7:1 */
+  --text-accent-hover: #33e4b5;
+
+  --border-default: var(--primitive-dark-border);
+  --border-strong: var(--primitive-dark-border-strong);
+
+  --accent-primary: var(--primitive-emerald-signal);
+  --accent-primary-hover: var(--primitive-emerald-signal-hover);
+  --accent-primary-fg: var(--primitive-obsidian);        /* 10.7:1 AAA */
+  --accent-tint: rgba(0, 217, 159, 0.12);
+  --accent-tint-border: rgba(0, 217, 159, 0.28);
+
+  --focus-ring: var(--primitive-emerald-signal);
+
+  --status-success-bg: rgba(0, 217, 159, 0.12);
+  --status-success-border: rgba(0, 217, 159, 0.3);
+  --status-success-fg: var(--primitive-emerald-signal);
+
+  --status-warning-bg: rgba(251, 191, 36, 0.12);
+  --status-warning-border: rgba(251, 191, 36, 0.3);
+  --status-warning-fg: var(--primitive-amber-400);
+
+  --status-error-bg: rgba(248, 113, 113, 0.12);
+  --status-error-border: rgba(248, 113, 113, 0.3);
+  --status-error-fg: var(--primitive-red-400);
+
+  --status-info-bg: rgba(56, 189, 248, 0.12);
+  --status-info-border: rgba(56, 189, 248, 0.3);
+  --status-info-fg: var(--primitive-sky-400);
+
+  --input-bg: var(--primitive-obsidian);
+  --input-fg: var(--primitive-ink-dark-primary);
+  --input-placeholder: var(--primitive-ink-dark-muted);
+  --input-border: var(--primitive-dark-border-strong);
+  --input-border-hover: var(--primitive-ink-dark-muted);
+  --input-border-focus: var(--primitive-emerald-signal);
+}
+
+@media (max-width: 768px) {
+  :root {
+    --container-gutter: var(--space-4);
+    --section-py: var(--space-16);
+    --section-py-spacious: var(--space-20);
+  }
+}

@@ -1,0 +1,141 @@
+/* ==========================================================================
+   SNATCHO LABS — GLOBAL BASE, BROWSER SURFACE & ACCESSIBILITY FOUNDATIONS
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+@media (pointer: fine) {
+  html {
+    overscroll-behavior: none;
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  caret-color: var(--accent-primary);
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Browser Surface Theming */
+::selection {
+  background-color: rgba(0, 217, 159, 0.24);
+  color: var(--primitive-ink-950);
+}
+
+[data-surface='dark'] ::selection,
+.surface-dark-context ::selection {
+  background-color: rgba(0, 217, 159, 0.28);
+  color: var(--primitive-white);
+}
+
+/* Keyboard Focus Visibility */
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: var(--focus-ring-offset);
+}
+
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Interactive Elements & Anchors */
+a {
+  text-underline-offset: 0.2em;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button,
+[role='button'],
+a[href] {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(0, 217, 159, 0.14);
+}
+
+/* Anchor Heading Clearance for Sticky Header */
+[id] {
+  scroll-margin-top: 6rem;
+}
+
+/* Tabular Numerals for Metrics, Pricing & Technical Specs */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Screen Reader Only Utility */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Scrollbar Theming */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--primitive-stone-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #9db0aa;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--primitive-stone-100);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primitive-emerald-700);
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

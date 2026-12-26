@@ -1,0 +1,55 @@
+.sl-surface {
+  border-radius: var(--surface-radius);
+  color: var(--text-primary);
+  transition:
+    border-color var(--duration-base) var(--ease-standard),
+    transform var(--duration-base) var(--ease-out-expo),
+    box-shadow var(--duration-base) var(--ease-standard);
+}
+
+.sl-surface--outlined {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-default);
+}
+
+.sl-surface--tinted {
+  background-color: var(--bg-surface-muted);
+  border: 1px solid var(--border-default);
+}
+
+.sl-surface--elevated {
+  background-color: var(--bg-surface);
+  border: none;
+  box-shadow: var(--shadow-md);
+}
+
+.sl-surface--dark {
+  background-color: var(--primitive-deep-teal);
+  border: 1px solid var(--primitive-dark-border);
+}
+
+.sl-surface--elevated-dark {
+  background-color: var(--primitive-elevated-dark);
+  border: 1px solid var(--primitive-dark-border-strong);
+}
+
+.sl-surface--interactive:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+}
+
+.sl-surface--pad-none {
+  padding: 0;
+}
+
+.sl-surface--pad-sm {
+  padding: var(--surface-padding-sm);
+}
+
+.sl-surface--pad-md {
+  padding: var(--surface-padding-md);
+}
+
+.sl-surface--pad-lg {
+  padding: var(--surface-padding-lg);
+}

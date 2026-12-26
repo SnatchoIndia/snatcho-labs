@@ -1,0 +1,41 @@
+# Snatcho Labs
+
+> Approachable technology. Serious engineering. Snatcho Labs is a technology solutions and software engineering partner helping startups and established businesses design, build, automate, and scale digital systems.
+
+## Identity & Scope
+- Brand: Snatcho Labs (independent B2B technology and software engineering business, distinct from Snatcho consumer shopping applications)
+- Canonical Domain: https://labs.snatchoindia.com
+- Contact Email: labs@snatchoindia.com
+- Location: Navi Mumbai, India (serving clients globally)
+
+## Transparent Commercial Pricing Overview
+- Founder Program (Monthly / Yearly Subscriptions — Cancel anytime, no lock-in):
+  - Basic Plan: ₹999/month (₹10,000/year) — domain & 3-5 page starter site setup, basic hosting/form setup, database management, personal tech manager & consultant.
+  - Standard Plan: ₹2,499/month (₹25,000/year) — all Basic benefits plus payment gateway integration, webpage navigate assistant, preferential tech support, 20% discount on extra services.
+  - Premium Plan: ₹4,999/month (₹50,000/year) — all Basic & Standard benefits plus website chatbot, personalized tech support, preference in new tech launch, 35% discount on extra services.
+  - Note: Custom web/mobile app builds and ERP deployments are quoted separately from monthly plans.
+- Business & Enterprise Starting Project / Retainer Ranges:
+  - Website Development (one-time build): Professional business websites starting ₹15,000; Advanced websites ₹35,000+; Custom web applications ₹80,000+.
+  - Business Dashboards & Internal Systems (one-time build): Starting ₹30,000; Advanced analytics ₹75,000+; Enterprise workflow platforms ₹1,00,000+.
+  - ERP & White-Label Systems (one-time build): Starter ERP ₹40,000+; Business ERP ₹90,000+; Custom ERP ₹2,00,000+; White-label custom pricing.
+  - AI & Automation Solutions (one-time setup): Business chatbots starting ₹15,000; AI automation systems ₹40,000+; Custom AI ₹1,50,000+.
+  - Enterprise CTO as a Service (monthly retainer): Startup ₹15,000/mo+; Growth ₹40,000/mo+; Partner ₹1,00,000/mo+.
+  - Hosting & Maintenance (annual plan): Managed hosting starting ₹3,000/yr; Maintenance plans ₹5,000/yr+; Technical support retainers ₹3,000/yr+.
+
+## Public Routes
+- Home: https://labs.snatchoindia.com/
+- Services: https://labs.snatchoindia.com/services
+- MIS Tool (Free Excel & CSV MIS Generator): https://labs.snatchoindia.com/products/analytics
+- Pricing & Packages: https://labs.snatchoindia.com/pricing
+- Snatcho Labs Insights (Guides & Blog): https://labs.snatchoindia.com/insights
+- Engineering Approach: https://labs.snatchoindia.com/approach
+- Internal Work & Reference Architectures: https://labs.snatchoindia.com/work
+- About: https://labs.snatchoindia.com/about
+- Contact / Free 20-Min Consultation: https://labs.snatchoindia.com/contact
+- Privacy Policy (Draft): https://labs.snatchoindia.com/privacy
+- Terms of Service (Draft): https://labs.snatchoindia.com/terms
+
+## Cornerstone Guides
+- How Much Does It Cost to Build a Business Website in India?: https://labs.snatchoindia.com/insights/how-much-does-a-business-website-cost-india
+- Website vs Web Application: What Does Your Business Actually Need?: https://labs.snatchoindia.com/insights/website-vs-web-application-what-does-your-business-need
+- 7 Business Processes You Can Automate Without Hiring More Staff: https://labs.snatchoindia.com/insights/7-business-processes-to-automate-without-hiring
