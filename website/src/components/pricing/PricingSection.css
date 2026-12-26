@@ -1,0 +1,310 @@
+.ps-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.ps-track-bar {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding: 0.375rem;
+  border-radius: var(--radius-lg);
+  background-color: var(--primitive-stone-100);
+  border: 1px solid var(--border-default);
+  align-self: flex-start;
+}
+
+.ps-track-btn {
+  padding: 0.625rem 1.125rem;
+  border-radius: var(--radius-md);
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  cursor: pointer;
+  transition: all var(--duration-fast) var(--ease-standard);
+}
+
+.ps-track-btn.is-active {
+  background-color: var(--primitive-deep-teal);
+  color: var(--primitive-white);
+  box-shadow: var(--shadow-sm);
+}
+
+.ps-founder__head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.ps-founder__head p {
+  margin-top: var(--space-2);
+  max-width: 58ch;
+}
+
+.ps-billing-toggle {
+  display: inline-flex;
+  padding: 0.25rem;
+  border-radius: var(--radius-full);
+  background-color: var(--primitive-stone-100);
+  border: 1px solid var(--border-default);
+}
+
+.ps-bill-btn {
+  padding: 0.4375rem 1rem;
+  border: none;
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  cursor: pointer;
+}
+
+.ps-bill-btn.is-active {
+  background-color: var(--primitive-deep-teal);
+  color: var(--primitive-emerald-signal);
+}
+
+.ps-founder-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5);
+  align-items: stretch;
+}
+
+.ps-plan-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.ps-plan-card.is-popular {
+  border: 2px solid var(--primitive-emerald-600);
+}
+
+.ps-plan-card__top {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.ps-plan-card__badges {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 1.75rem;
+}
+
+.ps-plan-type {
+  font-size: var(--text-xs);
+  font-weight: var(--weight-medium);
+  color: var(--text-muted);
+}
+
+.ps-plan-tagline {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.ps-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.25rem;
+  margin-top: var(--space-2);
+}
+
+.ps-price-val {
+  font-size: var(--text-4xl);
+  font-weight: var(--weight-bold);
+  color: var(--primitive-deep-teal);
+  letter-spacing: var(--tracking-tight);
+}
+
+.ps-price-unit {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  font-weight: var(--weight-medium);
+}
+
+.ps-plan-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  border-top: 1px solid var(--border-default);
+  padding-top: var(--space-4);
+}
+
+.ps-list-label {
+  margin: 0;
+  font-size: var(--text-xs);
+  font-weight: var(--weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.ps-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.ps-list li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-2);
+  align-items: start;
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+  line-height: var(--leading-normal);
+}
+
+.ps-check-ok {
+  color: var(--primitive-emerald-700);
+  margin-top: 0.18rem;
+}
+
+.ps-list--muted li {
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+}
+
+.ps-plan-for {
+  margin: var(--space-2) 0 0;
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  line-height: var(--leading-normal);
+}
+
+.ps-plan-footer {
+  margin-top: auto;
+  padding-top: var(--space-2);
+}
+
+.ps-footnote {
+  margin: var(--space-5) 0 0;
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  line-height: var(--leading-normal);
+}
+
+.ps-enterprise__head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+  max-width: 66ch;
+}
+
+.ps-ent-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.ps-ent-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.ps-ent-card__head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.ps-billing-chip {
+  align-self: flex-start;
+  font-size: var(--text-xs);
+  font-weight: var(--weight-semibold);
+  color: var(--primitive-emerald-800);
+  background-color: var(--primitive-emerald-50);
+  border: 1px solid var(--primitive-emerald-100);
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-full);
+}
+
+.ps-ent-suitable {
+  margin: 0;
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  line-height: var(--leading-normal);
+}
+
+.ps-tier-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.ps-tier-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-2);
+  padding: 0.5rem 0.625rem;
+  border-radius: var(--radius-md);
+  background-color: var(--primitive-mint-stone);
+  border: 1px solid var(--border-default);
+}
+
+.ps-tier-label {
+  font-size: var(--text-xs);
+  color: var(--text-primary);
+  font-weight: var(--weight-medium);
+}
+
+.ps-tier-price {
+  font-size: var(--text-xs);
+  font-weight: var(--weight-bold);
+  color: var(--primitive-deep-teal);
+  white-space: nowrap;
+}
+
+.ps-ent-scope {
+  border-top: 1px solid var(--border-default);
+  padding-top: var(--space-3);
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.ps-ent-scope p {
+  margin: 0;
+  font-size: var(--text-xs);
+  line-height: var(--leading-normal);
+  color: var(--text-secondary);
+}
+
+.ps-ent-footer {
+  margin-top: auto;
+}
+
+@media (max-width: 1024px) {
+  .ps-founder-grid,
+  .ps-ent-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .ps-founder-grid,
+  .ps-ent-grid {
+    grid-template-columns: 1fr;
+  }
+}

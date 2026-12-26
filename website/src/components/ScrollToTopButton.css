@@ -1,0 +1,54 @@
+.scroll-to-top {
+  position: fixed;
+  right: 1.5rem;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: var(--primitive-elevated-dark);
+  border: 1px solid var(--primitive-dark-border-strong);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition:
+    opacity var(--duration-base) var(--ease-standard),
+    transform var(--duration-base) var(--ease-out-expo),
+    bottom var(--duration-fast) var(--ease-standard);
+  pointer-events: none;
+  z-index: 900;
+  box-shadow: var(--shadow-md);
+}
+
+.scroll-to-top.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.scroll-to-top:hover {
+  transform: translateY(-3px);
+  border-color: var(--primitive-emerald-signal);
+}
+
+.scroll-to-top svg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.arrow-up {
+  font-size: 1.15rem;
+  color: var(--primitive-emerald-signal);
+  font-weight: 700;
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 768px) {
+  .scroll-to-top {
+    right: 1rem;
+    width: 46px;
+    height: 46px;
+  }
+}

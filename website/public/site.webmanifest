@@ -1,0 +1,15 @@
+{
+  "name": "Snatcho Labs",
+  "short_name": "Snatcho Labs",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#020909",
+  "background_color": "#020909",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

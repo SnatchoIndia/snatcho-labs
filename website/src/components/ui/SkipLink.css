@@ -1,0 +1,19 @@
+.sl-skip-link {
+  position: fixed;
+  top: -4rem;
+  left: var(--space-4);
+  z-index: var(--z-skip);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background-color: var(--primitive-obsidian);
+  color: var(--primitive-emerald-signal);
+  border: 1px solid var(--primitive-emerald-signal);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  text-decoration: none;
+  transition: top var(--duration-fast) var(--ease-out-expo);
+}
+
+.sl-skip-link:focus-visible {
+  top: var(--space-4);
+}

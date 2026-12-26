@@ -1,0 +1,120 @@
+.pricing-hero {
+  max-width: 68ch;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.pricing-hero__eyebrow {
+  align-self: flex-start;
+  font-size: var(--text-xs);
+  font-weight: var(--weight-semibold);
+  color: var(--primitive-emerald-800);
+  background-color: var(--primitive-emerald-50);
+  border: 1px solid var(--primitive-emerald-100);
+  padding: 0.3rem 0.75rem;
+  border-radius: var(--radius-full);
+}
+
+.pricing-hero__signals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-top: var(--space-2);
+}
+
+.pricing-hero__signals span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  color: var(--primitive-deep-teal);
+}
+
+.pricing-hero__signals svg {
+  color: var(--primitive-emerald-700);
+}
+
+.pricing-guide-head {
+  max-width: 62ch;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+}
+
+.pricing-guide-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.pricing-guide-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.pricing-guide-applies {
+  margin: 0;
+  font-size: var(--text-xs);
+  font-weight: var(--weight-semibold);
+  color: var(--primitive-emerald-700);
+}
+
+.pricing-guide-copy,
+.pricing-guide-excl {
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--text-secondary);
+}
+
+.pricing-guide-excl {
+  margin-top: auto;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--border-default);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.pricing-faq-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.pricing-faq-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.pricing-faq-ans {
+  margin: var(--space-3) 0 0;
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--text-secondary);
+}
+
+.pricing-bottom-cta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-6);
+}
+
+.pricing-bottom-cta p {
+  margin-top: var(--space-2);
+  max-width: 54ch;
+  color: var(--primitive-ink-dark-secondary);
+}
+
+@media (max-width: 960px) {
+  .pricing-guide-grid,
+  .pricing-faq-grid {
+    grid-template-columns: 1fr;
+  }
+}
