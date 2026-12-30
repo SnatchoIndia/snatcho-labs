@@ -114,6 +114,7 @@ export default function InsightDetailPage() {
         description={article.metaDescription}
         path={`/insights/${article.slug}`}
         image={ogImageUrl}
+        ogType="article"
         schema={schema}
       />
 

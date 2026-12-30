@@ -59,6 +59,7 @@ export default function TermsPage() {
         title="Terms of Service"
         description="Snatcho Labs website terms of service (draft pending formal legal review)."
         path="/terms"
+        noindex
       />
 
       <PageFrame>

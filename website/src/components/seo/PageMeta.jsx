@@ -34,6 +34,7 @@ export function PageMeta({
   noindex = false,
   robots = null,
   image = null,
+  ogType = 'website',
   schema = null,
 }) {
   useEffect(() => {
@@ -54,6 +55,7 @@ export function PageMeta({
     upsertMeta('name', 'robots', resolvedRobots);
     upsertLink('canonical', canonicalUrl);
 
+    upsertMeta('property', 'og:type', ogType);
     upsertMeta('property', 'og:title', fullTitle);
     upsertMeta('property', 'og:description', description);
     upsertMeta('property', 'og:url', canonicalUrl);
@@ -75,7 +77,7 @@ export function PageMeta({
     } else if (existing) {
       existing.remove();
     }
-  }, [title, description, path, noindex, robots, image, schema]);
+  }, [title, description, path, noindex, robots, image, ogType, schema]);
 
   return null;
 }

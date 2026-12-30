@@ -13,6 +13,7 @@ import {
   Trash2,
 } from 'lucide-react';
 import { Button, Surface, SpecLabel, Badge, Heading, Text } from '../ui';
+import { trackMisInteraction } from '../../lib/analytics';
 import './MisGeneratorWidget.css';
 
 const API_BASE = (import.meta.env.VITE_MIS_API_BASE_URL || 'http://127.0.0.1:8010').replace(/\/$/, '');
@@ -56,6 +57,7 @@ export function MisGeneratorWidget() {
     if (!file) return;
     setError('');
     setBusy(true);
+    trackMisInteraction('upload_initiated', { file_type: file.name.toLowerCase().endsWith('.csv') ? 'csv' : 'xlsx' });
     try {
       const form = new FormData();
       form.append('file', file);
@@ -78,6 +80,7 @@ export function MisGeneratorWidget() {
         setMappings({ ...first.mappings });
         setReportTitle(`${first.datasetFamilyLabel} MIS Report`);
       }
+      trackMisInteraction('inspect_completed', { sheet_count: (data.sheets || []).length });
       setStep('map');
     } catch (err) {
       if (err instanceof TypeError) {
@@ -122,6 +125,7 @@ export function MisGeneratorWidget() {
       }
       setReport(data.report);
       setDownloads(data.downloads);
+      trackMisInteraction('generate_completed', { dataset_family: data.report?.datasetFamily || 'general_tabular' });
       setStep('result');
     } catch (err) {
       setError(err.message || 'Generation failed.');
