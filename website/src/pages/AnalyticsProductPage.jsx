@@ -269,6 +269,46 @@ export default function AnalyticsProductPage() {
           </div>
         </Section>
 
+        <Section surface="muted" spacing="default">
+          <div className="ap-section-head">
+            <SpecLabel tone="accent">Frequently Asked Questions</SpecLabel>
+            <Heading level={2}>Common questions about MIS reporting &amp; privacy.</Heading>
+          </div>
+          <div className="ap-grid-2">
+            <Surface variant="paper" padding="lg" className="ap-feature-card">
+              <Heading level={3} size="h4">What is an MIS report?</Heading>
+              <Text variant="body">
+                A Management Information System (MIS) report summarizes operational spreadsheets—such
+                as sales, expenses, profit, inventory, or CRM leads—into clear KPIs, breakdowns,
+                trends, and reconciliation checks for management review.
+              </Text>
+            </Surface>
+            <Surface variant="paper" padding="lg" className="ap-feature-card">
+              <Heading level={3} size="h4">Is this MIS Tool free and anonymous?</Heading>
+              <Text variant="body">
+                Yes. No signup, Google OAuth, email, payment, or API key is required. You can
+                upload, map columns, preview checks, and download reports immediately.
+              </Text>
+            </Surface>
+            <Surface variant="paper" padding="lg" className="ap-feature-card">
+              <Heading level={3} size="h4">What happens to my uploaded spreadsheet?</Heading>
+              <Text variant="body">
+                Uploaded files are processed in isolated temporary storage without executing macros
+                and automatically deleted after 30 minutes—or immediately when you click Delete
+                Files &amp; Start Another.
+              </Text>
+            </Surface>
+            <Surface variant="paper" padding="lg" className="ap-feature-card">
+              <Heading level={3} size="h4">Can I upload multi-sheet Excel workbooks?</Heading>
+              <Text variant="body">
+                Yes. Macro-free .xlsx workbooks (up to 15 MB) with multiple tabs and .csv files are
+                supported. After inspection, choose the worksheet to analyze and confirm any
+                ambiguous columns.
+              </Text>
+            </Surface>
+          </div>
+        </Section>
+
         <Section surface="deep-teal" spacing="default">
           <div className="ap-cta" data-surface="dark">
             <SpecLabel tone="accent">Interested in Early Access?</SpecLabel>

@@ -8,18 +8,18 @@ const INSIGHTS_DIR = path.join(ROOT, 'src', 'content', 'insights');
 const SITEMAP_OUT = path.join(ROOT, 'public', 'sitemap.xml');
 const SITE_URL = 'https://labs.snatchoindia.com';
 
+// Only canonical, indexable, public pages belong in sitemap.xml.
+// Draft legal pages (/privacy, /terms) are excluded until formal legal review finishes.
 const STATIC_ROUTES = [
-  { path: '/', priority: '1.0', changefreq: 'weekly' },
-  { path: '/services', priority: '0.9', changefreq: 'monthly' },
-  { path: '/pricing', priority: '0.9', changefreq: 'monthly' },
-  { path: '/insights', priority: '0.8', changefreq: 'weekly' },
-  { path: '/approach', priority: '0.8', changefreq: 'monthly' },
-  { path: '/work', priority: '0.7', changefreq: 'monthly' },
-  { path: '/products/analytics', priority: '0.8', changefreq: 'monthly' },
-  { path: '/about', priority: '0.8', changefreq: 'monthly' },
-  { path: '/contact', priority: '0.9', changefreq: 'monthly' },
-  { path: '/privacy', priority: '0.4', changefreq: 'yearly' },
-  { path: '/terms', priority: '0.4', changefreq: 'yearly' },
+  { path: '/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-12-31' },
+  { path: '/services', priority: '0.9', changefreq: 'monthly', lastmod: '2026-12-31' },
+  { path: '/products/analytics', priority: '0.9', changefreq: 'monthly', lastmod: '2026-12-31' },
+  { path: '/pricing', priority: '0.9', changefreq: 'monthly', lastmod: '2026-12-31' },
+  { path: '/insights', priority: '0.8', changefreq: 'weekly', lastmod: '2026-12-31' },
+  { path: '/approach', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-31' },
+  { path: '/work', priority: '0.7', changefreq: 'monthly', lastmod: '2026-12-31' },
+  { path: '/about', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-31' },
+  { path: '/contact', priority: '0.9', changefreq: 'monthly', lastmod: '2026-12-31' },
 ];
 
 function extractFrontmatterFields(raw) {
@@ -49,13 +49,12 @@ async function generateSitemap() {
       path: `/insights/${slug}`,
       priority: '0.8',
       changefreq: 'monthly',
-      lastmod: fm.updatedAt || fm.publishedAt || '2026-11-30',
+      lastmod: fm.updatedAt || fm.publishedAt || '2026-12-31',
     });
   }
 
-  const today = '2026-11-30';
   const allUrls = [
-    ...STATIC_ROUTES.map((r) => ({ ...r, lastmod: today })),
+    ...STATIC_ROUTES,
     ...articleEntries.sort((a, b) => a.path.localeCompare(b.path)),
   ];
 
@@ -75,7 +74,7 @@ ${allUrls
 `;
 
   await fs.writeFile(SITEMAP_OUT, xml, 'utf8');
-  console.log(`Generated sitemap.xml with ${allUrls.length} URLs (${articleEntries.length} Insights articles).`);
+  console.log(`Generated sitemap.xml with ${allUrls.length} indexable URLs (${articleEntries.length} Insights articles).`);
 }
 
 generateSitemap().catch((err) => {

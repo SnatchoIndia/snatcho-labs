@@ -1,6 +1,7 @@
 import './App.css';
-import { lazy, Suspense } from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { lazy, Suspense, useEffect } from 'react';
+import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import { trackPageView } from './lib/analytics';
 import ErrorBoundary from './components/ErrorBoundary';
 import ScrollToTop from './components/ScrollToTop';
 import ScrollToTopButton from './components/ScrollToTopButton';
@@ -36,10 +37,19 @@ function RouteFallback() {
   );
 }
 
+function RouteTracker() {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    trackPageView(pathname);
+  }, [pathname]);
+  return null;
+}
+
 function App() {
   return (
     <MotionRoot>
       <Router>
+        <RouteTracker />
         <ScrollToTop />
         <ScrollToTopButton />
         <ErrorBoundary>

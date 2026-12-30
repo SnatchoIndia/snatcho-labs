@@ -62,6 +62,7 @@ export default function PrivacyPage() {
         title="Privacy Policy"
         description="Snatcho Labs B2B website and enquiry privacy notice (draft pending formal legal review)."
         path="/privacy"
+        noindex
       />
 
       <PageFrame>
